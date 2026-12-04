@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/Backend-Cloudflare%20Workers-F38020?logo=cloudflare" alt="Cloudflare" />
 </p>
 
-**Lya** 是一款高性能、全开源的轻量级跨端流媒体播放与沉浸式小说/漫画阅读 Web 应用程序。专为双端（PC 桌面大屏与手机移动端）自适应打造，融合现代 Web 标准技术、开源中文排版引擎与 Serverless 边缘实时同步架构。
+*一款高性能、全开源的轻量级跨端流媒体播放与沉浸式小说/漫画阅读 Web 应用程序。专为双端（PC 桌面大屏与手机移动端）自适应打造，融合现代 Web 标准技术、开源中文排版引擎与 Serverless 边缘实时同步架构。
 
 ---
 
