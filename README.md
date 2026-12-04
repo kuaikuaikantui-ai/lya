@@ -1,4 +1,4 @@
-# Lya (乐雅) · 沉浸式轻量跨端流媒体与阅读引擎
+#   宇穹视界 · 沉浸式轻量跨端流媒体与阅读引擎
 
 <p align="center">
   <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License" />
